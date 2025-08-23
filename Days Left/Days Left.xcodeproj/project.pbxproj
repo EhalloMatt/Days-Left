@@ -6,12 +6,7 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		9F036BE62E5A53AA00413A6B /* g.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F036BE52E5A53A700413A6B /* g.swift */; };
-/* End PBXBuildFile section */
-
 /* Begin PBXFileReference section */
-		9F036BE52E5A53A700413A6B /* g.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = g.swift; sourceTree = "<group>"; };
 		9FD927E92E54D7ED00434127 /* Days Left.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Days Left.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -39,7 +34,6 @@
 			children = (
 				9FD927EB2E54D7ED00434127 /* Days Left */,
 				9FD927EA2E54D7ED00434127 /* Products */,
-				9F036BE52E5A53A700413A6B /* g.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -125,7 +119,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9F036BE62E5A53AA00413A6B /* g.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
