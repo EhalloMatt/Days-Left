@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSFaceIDUsageDescription</key>
+	<string>This app uses Face ID to keep your Days Left countdowns secure.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>This app needs full calendar access to read your school events and show countdowns.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>This app needs calendar access to show school events and countdowns.</string>
+	<key>NSCalendarsWriteOnlyAccessUsageDescription</key>
+	<string>This app may request write-only access to add events, but will not read your school calendar.</string>
+</dict>
+</plist>
